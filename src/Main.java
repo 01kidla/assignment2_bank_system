@@ -11,7 +11,6 @@ public class Main {
         BillManager billManager = new BillManager();
         RequestManager requestManager = new RequestManager();
 
-        // ARRAY (Task 6)
         BankAccount[] array = {
                 new BankAccount(1, "Ali", 150000),
                 new BankAccount(2, "Sara", 220000),
